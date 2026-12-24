@@ -1,0 +1,15 @@
+# Temporary browser profiles
+_ffprof_*/
+
+# Vercel deployment artifacts
+.vercel/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# LibreOffice lock files
+.~lock.*#
