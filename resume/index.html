@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Devansh Kulkarni</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Devansh Kulkarni</a>
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Devansh Kulkarni</h1>
+        <p class="muted">B.E. Computer Science &amp; Engineering Student &middot; Bengaluru, India</p>
+        <p>Fifth-semester CSE student at Sir M. Visvesvaraya Institute of Technology. I enjoy building clean web applications using <strong>HTML</strong>, <strong>CSS</strong>, <strong>JavaScript</strong>, and <strong>PHP</strong>, along with Python scripting and SQL databases.</p>
+        <div class="actions">
+          <a href="resume.html" class="btn">View resume</a>
+          <a href="biodata.html" class="btn secondary">View bio-data</a>
+        </div>
+      </div>
+      <img src="images/avatar.svg" alt="Placeholder profile photo for Devansh Kulkarni" class="avatar">
+    </section>
+
+    <section aria-labelledby="focus-heading">
+      <h2 id="focus-heading">Areas of Interest</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Web Development</h3>
+          <p class="muted">Responsive multi-page sites using semantic HTML5, CSS Grid, Flexbox, and jQuery.</p>
+        </article>
+        <article class="card">
+          <h3>Backend &amp; Databases</h3>
+          <p class="muted">Form processing and simple REST-style endpoints with PHP, MySQL, and SQLite.</p>
+        </article>
+        <article class="card">
+          <h3>Programming</h3>
+          <p class="muted">Data structures, problem solving, and small command-line tools in C, Java, and Python.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      &copy; <span id="year">2026</span> Devansh Kulkarni. Sample portfolio created for Web Technology Lab (BCSL504).
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "bcsl504-registration-form",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Online Student Course Registration form (HTML, CSS, jQuery, PHP) for Web Technology Lab (BCSL504)."
+}
